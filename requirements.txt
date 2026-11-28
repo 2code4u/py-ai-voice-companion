@@ -1,0 +1,25 @@
+# ==========================================
+# Зависимости
+# ==========================================
+
+# LLM (OpenAI-совместимый API)
+openai>=1.0.0
+
+# Аудио (STT/TTS)
+sounddevice>=0.4.6
+soundfile>=0.12.1
+# numpy>=1.24.0
+
+# Gradio клиент (для RVC/TTS)
+gradio-client>=0.10.0
+gradio==6.20.0
+
+# VTube Studio API
+requests>=2.31.0
+
+# Чтение чата
+irc>=19.0.0
+# youtube-live-chat-parser>=1.0.0
+
+# Конфиги
+pyyaml>=6.0

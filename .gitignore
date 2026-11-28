@@ -1,0 +1,31 @@
+# Secrets
+.env
+personality.py
+plans.txt
+utils-dev
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+**/.venv/**
+**/models/**
+
+# Logs
+logs/
+
+# Virtual env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+.gigacode_vsc
+
+# OS
+.DS_Store
+Thumbs.db

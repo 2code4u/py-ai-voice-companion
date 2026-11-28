@@ -1,0 +1,88 @@
+predict_params:
+  terms_accepted: "Согласие (Checkbox)"
+  tts_file: "Текст для озвучки (Textbox, param_1)"
+  tts_text: "Текст голоса/имя (Textbox, required, param_2)"
+  voice_dropdown: "Dropdown с голосами (param_3)"
+  tts_rate: "Скорость речи (Slider, param_4)"
+  pitch: "Высота тона (Slider, param_5)"
+  index_rate: "Влияние индекса (Slider, param_6)"
+  volume_envelope: "Объём огибающей (Slider, param_7)"
+  protect: "Защита гласных (Slider, param_8)"
+  f0_method: "Метод F0 (Dropdown, param_9)"
+  output_tts_path: "Путь сырого TTS (Textbox, param_10)"
+  output_rvc_path: "Путь RVC аудио (Textbox, param_11)"
+  pth_path: "Модель .pth (Dropdown, param_12)"
+  index_path: "Индекс .index (Dropdown, param_13)"
+  split_audio: "Разбивка на фразы (Checkbox, param_14)"
+  f0_autotune_strength: "Сила авто-тюна (Slider, param_15)"
+  f0_autotune: "Авто-тюн (Checkbox, param_16)"
+  hop_length: "Размер блока (Slider, param_17)"
+  export_format: "Формат (Dropdown, param_18)"
+  embedder_model: "Эмбеддер (Dropdown, param_19)"
+  embedder_model_custom: "Кастомный эмбеддер (Dropdown, required, param_20)"
+  sid: "ID диктора (Dropdown, param_21)"
+  clean_audio: "Очистка аудио (Checkbox, param_22)"
+  denoise_1: "Неизвестный float (Slider, param_23)"
+  denoise_2: "Неизвестный float (Slider, param_24)"
+  cleanup_mode: "Режим очистки (Dropdown, param_25)"
+  cleanup_strength: "Сила очистки (Slider, param_26)"
+
+predict_order:
+  - terms_accepted
+  - tts_file
+  - tts_text
+  - voice_dropdown
+  - tts_rate
+  - pitch
+  - index_rate
+  - volume_envelope
+  - protect
+  - f0_method
+  - output_tts_path
+  - output_rvc_path
+  - pth_path
+  - index_path
+  - split_audio
+  - f0_autotune_strength
+  - f0_autotune
+  - hop_length
+  - export_format
+  - embedder_model
+  - embedder_model_custom
+  - sid
+  - clean_audio
+  - denoise_1
+  - denoise_2
+  - cleanup_mode
+  - cleanup_strength
+
+defaults:
+  terms_accepted: true
+  tts_file: ""
+  tts_text: ""
+  voice_dropdown: "ru-RU-SvetlanaNeural"
+  tts_rate: 10
+  pitch: 6
+  index_rate: 0.4
+  volume_envelope: 0.5
+  protect: 0.33
+  f0_method: fcpe # fcpe rmvpe
+  output_tts_path: "logs/tts_raw.wav"
+  output_rvc_path: "logs/tts_converted.wav"
+  # pth_path: "logs/weights/Shulman_Elena.pth"
+  pth_path: "logs/weights/Judy_Hopps_Russian_e250_s2500.pth"
+  # index_path: "logs/Shulman_Elena/Shulman_Elena.index"
+  index_path: "logs/Judy_Hopps_Russian_e250_s2500/added_IVF510_Flat_nprobe_1_Judy_Hopps_Russian_v2.index"
+  split_audio: false
+  f0_autotune_strength: 1
+  f0_autotune: false
+  hop_length: 128
+  export_format: WAV
+  embedder_model: contentvec
+  embedder_model_custom: ""
+  sid: 0
+  clean_audio: false
+  denoise_1: 1
+  denoise_2: 1
+  cleanup_mode: 'off'
+  cleanup_strength: 6
